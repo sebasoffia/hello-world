@@ -1,4 +1,4 @@
-# Vuelos AEP ⇄ SCL — consulta del 2026-12-08
+# Vuelos AEP ⇄ SCL — consulta del 2026-12-10
 
 Grupo: 2 adultos + 1 niño(s). Precios en USD para **todo el grupo**, vuelos directos, con carry-on incluido (carry_on=1, despachado=0).
 
@@ -6,43 +6,35 @@ Grupo: 2 adultos + 1 niño(s). Precios en USD para **todo el grupo**, vuelos dir
 
 | # | Ida | Vuelta | Días | Total USD | Por persona |
 |---|---|---|---|---|---|
-| 1 | 2026-12-16 22:30 (LATAM) | 2027-01-22 21:50 (Aerolineas Argentinas) | 37 | 874 | 291 |
-| 2 | 2026-12-21 07:00 (Aerolineas Argentinas) | 2027-01-22 21:50 (Aerolineas Argentinas) | 32 | 1,047 | 349 |
-| 3 | 2026-12-14 05:40 (JetSMART) | 2027-01-22 21:50 (Aerolineas Argentinas) | 39 | 1,061 | 353 |
+| 1 | 2026-12-16 05:45 (JetSMART) | 2027-01-24 10:15 (Aerolineas Argentinas) | 39 | 1,050 | 350 |
+| 2 | 2026-12-14 05:40 (JetSMART) | 2027-01-24 10:15 (Aerolineas Argentinas) | 41 | 1,092 | 364 |
+| 3 | 2026-12-19 21:00 (LATAM) | 2027-01-24 10:15 (Aerolineas Argentinas) | 36 | 1,287 | 429 |
 
 ## Precio más bajo por día — ida
 
 | Fecha | Aerolínea | Hora | Total USD | vs. ayer |
 |---|---|---|---|---|
-| 2026-12-14 | JetSMART | 05:40 | 778 | +0% |
-| 2026-12-16 | LATAM | 22:30 | 591 | +11% |
-| 2026-12-21 | Aerolineas Argentinas | 07:00 | 764 | +10% |
+| 2026-12-14 | JetSMART | 05:40 | 777 | -0% |
+| 2026-12-16 | JetSMART | 05:45 | 735 | +24% |
+| 2026-12-19 | LATAM | 21:00 | 972 | — |
 
 ## Precio más bajo por día — vuelta
 
 | Fecha | Aerolínea | Hora | Total USD | vs. ayer |
 |---|---|---|---|---|
-| 2027-01-22 | Aerolineas Argentinas | 21:50 | 283 | -22% |
-| 2027-01-23 | Aerolineas Argentinas | 10:15 | 283 | -28% |
-| 2027-01-24 | LATAM | 17:28 | 290 | -12% |
-| 2027-01-26 | Aerolineas Argentinas | 10:25 | 314 | +13% |
-| 2027-01-27 | Aerolineas Argentinas | 10:15 | 314 | +1% |
-| 2027-01-28 | Aerolineas Argentinas | 10:15 | 314 | +1% |
-| 2027-01-29 | JetSMART | 13:23 | 438 | +5% |
-| 2027-01-30 | Aerolineas Argentinas | 10:15 | 349 | -31% |
-| 2027-01-31 | JetSMART | 07:23 | 513 | +1% |
-| 2027-02-01 | Aerolineas Argentinas | 21:50 | 349 | +13% |
-| 2027-02-02 | Aerolineas Argentinas | 21:15 | 349 | +1% |
-| 2027-02-03 | Aerolineas Argentinas | 21:50 | 400 | +2% |
-| 2027-02-04 | Aerolineas Argentinas | 21:35 | 314 | +1% |
-| 2027-02-05 | Aerolineas Argentinas | 21:50 | 314 | +13% |
+| 2027-01-24 | Aerolineas Argentinas | 10:15 | 315 | +9% |
+| 2027-01-25 | LATAM | 17:28 | 333 | — |
+| 2027-01-26 | Aerolineas Argentinas | 10:25 | 315 | +0% |
+| 2027-01-29 | JetSMART | 07:23 | 439 | +0% |
+| 2027-02-01 | Aerolineas Argentinas | 10:15 | 350 | +0% |
+| 2027-02-02 | Aerolineas Argentinas | 21:15 | 315 | -10% |
+| 2027-02-03 | Aerolineas Argentinas | 10:15 | 350 | -12% |
+| 2027-02-04 | Aerolineas Argentinas | 21:35 | 315 | +0% |
+| 2027-02-05 | Aerolineas Argentinas | 10:15 | 315 | +0% |
 
 ## Alertas de baja de precio
 
-- 🔻 vuelta 2027-01-22: bajó 22% (363 → 283 USD)
-- 🔻 vuelta 2027-01-23: bajó 28% (394 → 283 USD)
-- 🔻 vuelta 2027-01-24: bajó 12% (328 → 290 USD)
-- 🔻 vuelta 2027-01-30: bajó 31% (506 → 349 USD)
+- 🔻 vuelta 2027-02-03: bajó 12% (400 → 350 USD)
 
 ## Notas
 

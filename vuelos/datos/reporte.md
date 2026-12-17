@@ -1,26 +1,8 @@
-# Vuelos AEP ⇄ SCL — consulta del 2026-12-16
+# Vuelos AEP ⇄ SCL — consulta del 2026-12-17
 
 Grupo: 2 adultos + 1 niño(s). Precios en USD para **todo el grupo**, vuelos directos, con carry-on incluido (carry_on=1, despachado=0).
 
-## Mejores combinaciones ida + vuelta
-
-| # | Ida | Vuelta | Días | Total USD | Por persona |
-|---|---|---|---|---|---|
-
-## Precio más bajo por día — ida
-
-| Fecha | Aerolínea | Hora | Total USD | vs. ayer |
-|---|---|---|---|---|
-
-## Precio más bajo por día — vuelta
-
-| Fecha | Aerolínea | Hora | Total USD | vs. ayer |
-|---|---|---|---|---|
-| 2027-01-31 | Aerolineas Argentinas | 20:15 | 540 | +36% |
-
-## Alertas de baja de precio
-
-Sin bajas relevantes respecto de la consulta anterior.
+**No se obtuvieron resultados.** Revise los errores más abajo.
 
 ## Notas
 

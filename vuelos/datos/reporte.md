@@ -1,4 +1,4 @@
-# Vuelos AEP ⇄ SCL — consulta del 2026-12-23
+# Vuelos AEP ⇄ SCL — consulta del 2026-12-24
 
 Grupo: 2 adultos + 1 niño(s). Precios en USD para **todo el grupo**, vuelos directos, con carry-on incluido (carry_on=1, despachado=0).
 
